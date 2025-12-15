@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DOM Interaction</title>
+</head>
+
+<body>
+
+  <h1>DOM Example</h1>
+
+  <p id="output">Your text will appear here</p>
+
+  <input type="text" id="userInput" placeholder="Enter text">
+  <button id="btn">Show Text</button>
+
+  <script>
+    const input = document.getElementById("userInput");
+    const paragraph = document.getElementById("output");
+    const button = document.getElementById("btn");
+
+    button.addEventListener("click", function () {
+      paragraph.textContent = input.value;
+    });
+  </script>
+
+</body>
+</html>
